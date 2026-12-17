@@ -1,0 +1,8 @@
+html, body {
+  margin: 0; padding: 0; background: #04141e;
+  font-family: system-ui, sans-serif;
+}
+#game {
+  display: block; width: 1024px; height: 640px;
+  background: #071e2a;
+}
